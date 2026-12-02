@@ -9,7 +9,7 @@ int main()
     const int SIZE = 5;
     const int MAX_DIGIT = 9;
 
-    srand((time(0));
+    srand((time(0)));
 
     int winningDigits[SIZE] = {};
     int player[SIZE] = {};
